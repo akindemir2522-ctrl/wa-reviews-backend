@@ -1,0 +1,18 @@
+{
+  "review": {
+    "title": "Share your review",
+    "rating": "Rating",
+    "text": "Your feedback",
+    "addPhotos": "Add photos",
+    "addVideo": "Add video",
+    "submit": "Submit",
+    "thanks": "Thank you! Your review was submitted.",
+    "earned": "You earned {{points}} points",
+    "nextTier": "{{pointsToGo}} more points to reach {{next}}",
+    "rewardIssued": "Discount code: {{code}} ({{value}}%)"
+  },
+  "errors": {
+    "invalid_token": "Link is invalid or expired",
+    "duplicate": "You already submitted a review for this product"
+  }
+}

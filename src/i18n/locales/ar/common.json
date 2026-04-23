@@ -1,0 +1,12 @@
+{
+  "review.title": "Ø´Ø§Ø±ÙÙØ§ Ø±Ø£ÙÙ",
+  "review.rating": "Ø§ÙØªÙÙÙÙ",
+  "review.body": "Ø§ÙØªØ¨ ÙØ±Ø§Ø¬Ø¹ØªÙ",
+  "review.submit": "Ø¥Ø±Ø³Ø§Ù",
+  "review.thanks": "Ø´ÙØ±Ø§Ù ÙÙ! Ø­ØµÙØª Ø¹ÙÙ {{points}} ÙÙØ·Ø©.",
+  "level.bronze": "Ø¨Ø±ÙÙØ²Ù",
+  "level.silver": "ÙØ¶Ù",
+  "level.gold": "Ø°ÙØ¨Ù",
+  "errors.invalid_token": "Ø§ÙØ±Ø§Ø¨Ø· ØºÙØ± ØµØ§ÙØ­",
+  "errors.already_submitted": "ØªÙ Ø¥Ø±Ø³Ø§Ù Ø§ÙÙØ±Ø§Ø¬Ø¹Ø© ÙØ³Ø¨ÙØ§Ù"
+}

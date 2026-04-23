@@ -1,0 +1,12 @@
+{
+  "review.title": "Share your experience",
+  "review.rating": "Rating",
+  "review.body": "Write your review",
+  "review.submit": "Submit",
+  "review.thanks": "Thanks! You earned {{points}} points.",
+  "level.bronze": "Bronze",
+  "level.silver": "Silver",
+  "level.gold": "Gold",
+  "errors.invalid_token": "Invalid link",
+  "errors.already_submitted": "Review already submitted"
+}

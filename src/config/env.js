@@ -1,0 +1,3 @@
+import { z } from 'zod';
+const s=z.object({ PORT:z.coerce.number().default(4000),NODE_ENV:z.string().default('development'),APP_URL:z.string().url(),PUBLIC_REVIEW_URL:z.string().url(),MONGO_URI:z.string(),REDIS_URL:z.string(),JWT_SECRET:z.string().min(16),REVIEW_LINK_SECRET:z.string().min(16),SHOPIFY_API_KEY:z.tring(),SHOPIFY_API_SECRET:z.string(),SHOPIFY_SCOPES:z.string(),SHOPIFY_WEBHOOK_SECRET:z.string(),HOST_NAME:z.string(),D360_API_KEY:z.string().optional().default(''),D360_API_URL:z.string().url().default('https://waba-v2.360dialog.io'),CLOUDINARY_CLOUD_NAME:z.string(),CLOUDINARY_API_KEY:z.string(),CLOUDINARY_API_SECRET:z.string(),CLOUDINARY_UPLOAD_PRESET:z.string() });
+export const env=s.parse(process.env);
